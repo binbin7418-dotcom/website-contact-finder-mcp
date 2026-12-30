@@ -8,4 +8,4 @@ Domain email search without guessing: public contact emails with source page, ty
 `GET /domain?domain=stripe.com` → HTTP 200. Found `sales@stripe.com` (generic, confidence 90, source https://stripe.com/contact). has_mx/SPF/DMARC all true; generic_count 1, personal_count 0.
 
 ## Pricing
-RapidAPI free BASIC 50 requests/mo; PRO $12/mo for 8,000 requests/mo, then $0.002/request. MCPize Free 20 calls/mo; Pro $12/mo for 1,500 calls.
+RapidAPI free BASIC 50 requests/mo; RapidAPI Pro: $15/month for 10,000 requests, then $0.002 per additional request. MCPize Free 20 calls/mo; Pro $12/mo for 1,500 calls.
