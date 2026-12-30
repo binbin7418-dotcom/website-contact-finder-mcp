@@ -1,6 +1,6 @@
 # Website Contact & Verified Email Finder MCP Server
 
-**Hunter.io ($49/mo) alternative for Claude Desktop, Cursor, Windsurf, and n8n** — Free 50/mo tier, Pro **$12/mo** (8,000 domains), misses are not billed.
+**Hunter.io ($49/mo) alternative for Claude Desktop, Cursor, Windsurf, and n8n** — Free 50/mo tier, RapidAPI Pro: $15/month for 10,000 requests, then $0.002 per additional request, misses are not billed.
 
 - **RapidAPI**: [Website Contact & Verified Email Finder](https://rapidapi.com/binbin7418/api/website-contact-verified-email-finder-15-no-key?utm_source=github&utm_medium=mcp)
 - **n8n Google Sheets Template**: [10-Contact-Finder.json](https://github.com/binbin7418-dotcom/n8n-workflows-newkwlab/blob/main/workflows/10-Contact-Finder.json?utm_source=github&utm_medium=mcp)
